@@ -23,6 +23,11 @@ var taskSchema = new mongoose.Schema({
         type: String,
         enum: ['Pending', 'In Progress', 'Completed'],
         default: 'Pending'
+    },
+    user: {
+        type: mongoose.Schema.Types.ObjectId,
+        ref: 'User',
+        required: true
     }
 });
 
