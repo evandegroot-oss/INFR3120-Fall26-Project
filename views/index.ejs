@@ -76,7 +76,12 @@
                         <tr>
                             <td><%= task.title %></td>
                             <td><%= task.description %></td>
-                            <td><%= task.dueDate %></td>
+                            <td><%= new Date(task.dueDate).toLocaleDateString('en-CA', {
+                                year: 'numeric',
+                                month: 'long',
+                                day: 'numeric',
+                                timeZone: 'UTC'
+                            }) %></td>
                             <td><%= task.priority %></td>
                             <td><%= task.status %></td>
                         </tr>
