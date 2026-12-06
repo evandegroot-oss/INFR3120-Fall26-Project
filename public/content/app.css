@@ -1,8 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
 body {
   padding: 50px;
-  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  background-color: #e9edf1;
+  color: #141414;
+}
+
+button, input, textarea, select {
+  font-family: inherit;
 }
 
 a {
   color: #00B7FF;
+}
+
+.custom-navbar {
+  background-color: #263747;
+  padding: 15px 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.custom-navbar .navbar-brand {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.custom-navbar .nav-link {
+  color: #e9edf1;
+  margin-left: 10px;
+  padding: 8px 15px;
+  border-radius: 5px;
+  transition: background-color 0.2s;
+}
+
+.custom-navbar .nav-link:hover {
+  background-color: #141414;
+  color: #ffffff;
+}
+
+.custom-navbar img {
+  border-radius: 6px;
+  object-fit: contain;
+}
+
+.btn-primary, .btn-success {
+  background-color: #263747;
+  border: none;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 600;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover, .btn-success:hover {
+  background-color: #141414;
+  color: #ffffff;
+}
+
+.btn-warning, .btn-danger {
+  background-color: #ffffff;
+  color: #141414;
+  border: 1px solid #141414;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.btn-warning:hover, .btn-danger:hover {
+  background-color: #141414;
+  color: #ffffff;
+}
+
+/* space between navigation bar and page headings */
+h1 {
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+
+
+
+/*dashboard table header */
+.table thead th {
+  background-color: #263747;
+  color: #ffffff;
+  padding: 12px;
+}
+
+/* make everything vertical in table */
+.table td {
+  vertical-align: middle;
+}
+
+/* dashboard table good looking */
+.table {
+  border-radius: 10px;
+  overflow: hidden;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+
+/*task priority colours */
+.priority-high {
+  color: #d11e1e !important;
+  font-weight: bold;
+}
+
+.priority-medium {
+  color: #b88a00 !important;
+  font-weight: bold;
+}
+
+.priority-low {
+  color: #09a342 !important;
+  font-weight: bold;
 }
